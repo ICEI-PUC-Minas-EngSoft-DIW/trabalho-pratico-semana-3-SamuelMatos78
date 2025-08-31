@@ -1,12 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Autores e Livros</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header class="cabecalho">
+        <img src="old-books-436498_1280.jpg" alt="Logo de Livro" class="logo">
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Autores</a></li>
+                <li><a href="#">Livros</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+
+           
+        </nav>
+
+        <section class="barra-pesquisa">
+            <form>
+                <input type="text" id="pesquisa" name="pesquisa" placeholder="Digite o nome do autor ou livro">
+                <button type="submit">Pesquisar</button>
+            </form>
+        </section>
+    </header>
+
+    <section class="barra-pesquisa">
+        <form>
+            <input type="text" id="pesquisa" name="pesquisa" placeholder="Digite o nome do autor ou livro">
+            <button type="submit">Pesquisar</button>
+        </form>
+    </section>
     
+    <main>
+        <section class="secao-autores">
+            <h2>Autores Destacados</h2>
+            <article class="artigo">
+                <img src="https://picsum.photos/id/237/200/300" alt="Autor Exemplo">
+                <h3>Autor Exemplo</h3>
+                <p>Breve biografia do autor, conhecido por obras clássicas.</p>
+            </article>
+            <article class="artigo">
+                <img src="https://picsum.photos/id/238/200/300" alt="Outro Autor">
+                <h3>Outro Autor</h3>
+                <p>Biografia de um autor contemporâneo com publicações recentes.</p>
+            </article>
+        </section>
+        
+        <section class="secao-livros">
+            <h2>Livros Recomendados</h2>
+            <article class="artigo">
+                <img src="https://picsum.photos/id/239/200/300" alt="Livro Exemplo">
+                <h3>Livro Exemplo</h3>
+                <p>Descrição breve de um livro clássico.</p>
+            </article>
+            <article class="artigo">
+                <img src="https://picsum.photos/id/240/200/300" alt="Outro Livro">
+                <h3>Outro Livro</h3>
+                <p>Resumo de uma publicação moderna.</p>
+            </article>
+        </section>
+        
+        <section class="formulario">
+            <h2>Atualize-se</h2>
+            <form>
+                <label for="pesquisa">Tema favorito:</label>
+                <input type="text" id="pesquisa" name="pesquisa" placeholder="Drama,suspence...">
+                
+                <label for="email">E-mail para noticias:</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com">
+                
+                <button type="submit">Fique Informado</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer class="rodape">
+        <p>Copyright © 2025 - Autores e Livros | <a href="#">Sobre</a> | <a href="#">Privacidade</a></p>
+    </footer>
 </body>
 </html>

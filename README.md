@@ -8,17 +8,20 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Samuel Oliveira Matos
+- Matricula: 789836
+- Proposta de projeto escolhida: Um serviço sobre noticias de livros 
+- Breve descrição sobre seu projeto: Um serviço que anuncia livros de seu interesse, curiosidade sobre autores e novos lançamentos, podendo fornecer até local de compra e atualizações por email
 
 
 ## Print do(s) wireframe(s) criado
 
-<<  COLOQUE A IMAGEM AQUI >>
+
+![alt text](public/imgs/wireframe.jpg)
+
+
 
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![alt text](public/imgs/paginapronta.jpg)
